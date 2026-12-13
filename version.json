@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.13",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-13.apk",
-  "notes": "New sounds when enemies hit the castle, and a softer Ice Mage chime."
+  "versionCode": 14,
+  "versionName": "1.0.14",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-14.apk",
+  "notes": "Big update: skill tree, farms and mines, a new 3D look, a new pond, new sounds and a smoother game."
 }
