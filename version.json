@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.14",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-14.apk",
-  "notes": "Big update: skill tree, farms and mines, a new 3D look, a new pond, new sounds and a smoother game."
+  "versionCode": 15,
+  "versionName": "1.0.15",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-15.apk",
+  "notes": "Fixed build spots on every map, skins, a 24-level campaign in 3 regions plus secret levels, rewards, chests, daily quests and your Profile."
 }
