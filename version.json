@@ -1,1 +1,6 @@
-{ "versionCode": 0, "versionName": "", "apk": "", "notes": "" }
+{
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-10.apk",
+  "notes": "Upright layout, pick 1 of 3 bonuses, shorter levels, more castle troops, Survival mode, smoother on phones."
+}
