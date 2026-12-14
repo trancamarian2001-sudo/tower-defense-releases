@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.15",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-15.apk",
-  "notes": "Fixed build spots on every map, skins, a 24-level campaign in 3 regions plus secret levels, rewards, chests, daily quests and your Profile."
+  "versionCode": 17,
+  "versionName": "1.0.17",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-17.apk",
+  "notes": "Hero, tower abilities, weather and elite enemies, bestiary, card album, season track, challenges, Adventures (Expedition, Weekly Boss, Sandbox), Map Maker, Road Builder and vibration."
 }
