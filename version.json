@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-19.apk",
-  "notes": "New lobby: living arena, big Battle button, 4 timed chest slots, swipeable tab bar. Castle troops redrawn with animation."
+  "versionCode": 20,
+  "versionName": "1.0.20",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-20.apk",
+  "notes": "New glossy cartoon towers and crews. Fixes: tower tops no longer cut off, arrows leave from the archers, tab bar labels."
 }
