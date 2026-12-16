@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.17",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-17.apk",
-  "notes": "Hero, tower abilities, weather and elite enemies, bestiary, card album, season track, challenges, Adventures (Expedition, Weekly Boss, Sandbox), Map Maker, Road Builder and vibration."
+  "versionCode": 18,
+  "versionName": "1.0.18",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-18.apk",
+  "notes": "New graphics: detailed animated enemies, detailed towers, new effects, brighter map, profile corner with avatars and a new lobby."
 }
