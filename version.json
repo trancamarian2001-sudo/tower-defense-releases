@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.18",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-18.apk",
-  "notes": "New graphics: detailed animated enemies, detailed towers, new effects, brighter map, profile corner with avatars and a new lobby."
+  "versionCode": 19,
+  "versionName": "1.0.19",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-19.apk",
+  "notes": "New lobby: living arena, big Battle button, 4 timed chest slots, swipeable tab bar. Castle troops redrawn with animation."
 }
