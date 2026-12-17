@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.20",
-  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-20.apk",
-  "notes": "New glossy cartoon towers and crews. Fixes: tower tops no longer cut off, arrows leave from the archers, tab bar labels."
+  "versionCode": 22,
+  "versionName": "1.0.22",
+  "apk": "https://raw.githubusercontent.com/trancamarian2001-sudo/tower-defense-releases/main/apk/TowerDefense-22.apk",
+  "notes": "Animated main menu and new loading screen with the cover painting, painted towers and enemies, new Royal Valley map, smoother enemy walk, battle buttons no longer overlap, smoother on phones."
 }
